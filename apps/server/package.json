@@ -11,19 +11,19 @@
     "db:migrate": "tsx src/db/cli.ts"
   },
   "dependencies": {
-    "@ai-sdk/openai-compatible": "1.0.61",
+    "@ai-sdk/openai-compatible": "3.0.99",
     "@codingagent/shared": "*",
-    "@hono/node-server": "^1.19.0",
-    "ai": "5.0.285",
+    "@hono/node-server": "^2.1.6",
+    "ai": "7.1.0",
     "better-sqlite3": "^12.4.1",
-    "diff": "^7.0.0",
+    "diff": "^9.0.0",
     "dotenv": "^17.2.2",
     "execa": "^9.6.0",
     "fast-glob": "^3.3.3",
     "hono": "^4.13.16",
     "ignore": "^7.0.5",
     "node-pty": "1.1.0",
-    "zod": "^3.25.76"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@types/better-sqlite3": "^7.6.13",
